@@ -1,4 +1,4 @@
-The Motionbuilder engine contains a standard platform for integrating Shotgun Pipeline Toolkit Apps into Motionbuilder. It is light weight and straight forward and adds a Shotgun menu to the main menu.
+The Motionbuilder engine contains a standard platform for integrating Shotgun Pipeline Toolkit (Sgtk) Apps into Motionbuilder. It is light weight and straight forward and adds a Shotgun menu to the main menu.
 
 
 <center>
