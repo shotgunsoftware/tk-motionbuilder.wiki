@@ -1,5 +1,10 @@
 Welcome to the release notes for this Engine. Below you will find an overview of all the changes we did for each release. We try to be as detailed as possible and include all bugs we have fixed, features we have added and things that may have changed. If you have questions about a particular release, don't hesitate to contact our support team!
 
+# v0.4.0
+**2017-Nov-20**
+
+Now houses publish2 plugin hooks and supports template-based worklfows
+
 # v0.3.1
 **2016-Feb-18**
 
@@ -64,6 +69,8 @@ Added pyside support.
 
 # v0.1.0
 Initial Release
+
+
 
 
 
